@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1517-find-users-with-valid-e-mails](https://github.com/Abhinav1574k/AbhiCode/tree/master/1517-find-users-with-valid-e-mails) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Abhinav1574k/AbhiCode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/Abhinav1574k/AbhiCode/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/Abhinav1574k/AbhiCode/tree/master/1693-daily-leads-and-partners) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Abhinav1574k/AbhiCode/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Abhinav1574k/AbhiCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Euclidean Algorithm
