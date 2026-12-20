@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/Abhinav1574k/AbhiCode/tree/master/3838-weighted-word-mapping) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abhinav1574k/AbhiCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3895-count-digit-appearances](https://github.com/Abhinav1574k/AbhiCode/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Abhinav1574k/AbhiCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/3904-smallest-stable-index-ii) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/Abhinav1574k/AbhiCode/tree/master/4010-maximize-pair-strength-using-gcd) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/Abhinav1574k/AbhiCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3894-traffic-signal-color](https://github.com/Abhinav1574k/AbhiCode/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/Abhinav1574k/AbhiCode/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/Abhinav1574k/AbhiCode/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/Abhinav1574k/AbhiCode/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/Abhinav1574k/AbhiCode/tree/master/3959-check-good-integer) |
