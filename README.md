@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Abhinav1574k/AbhiCode/tree/master/0056-merge-intervals) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0229-majority-element-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/Abhinav1574k/AbhiCode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Abhinav1574k/AbhiCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/Abhinav1574k/AbhiCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0441-arranging-coins](https://github.com/Abhinav1574k/AbhiCode/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Abhinav1574k/AbhiCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Abhinav1574k/AbhiCode/tree/master/1346-check-if-n-and-its-double-exist) |
