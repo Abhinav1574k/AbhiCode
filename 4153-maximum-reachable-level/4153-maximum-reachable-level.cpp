@@ -10,12 +10,12 @@ public:
             }
 
             if(t < 0){
-                return x > 100 ? 100 : x;
+                return min(100, x);
             }
 
             x++;
         }
 
-        return x > 100 ? 100 : x;
+        return min(100, x);
     }
 };
